@@ -4,7 +4,8 @@
 얼굴 검출과 G-code 생성은 PC가, 모터 구동은 UNO Q가 맡습니다.
 
 ## 폴더 구성
-
+| 경로 | 내용 |
+|---|---|
 | `debugging/face_to_plotter_debug.ipynb` | 모터 점검부터 그리기까지 단계별 노트북 |
 | `model/face_detection_yunet_2023mar.onnx` | 얼굴 검출 모델 (OpenCV YuNet) |
 | `board/pen_plotter_unoq/` | UNO Q 펌웨어 |
